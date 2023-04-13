@@ -12,3 +12,10 @@ Once a player has acquired an NFT of a Pokemon character, they can use it to pla
 The NFTs are also designed to have a real-world value, meaning that players can potentially earn money by collecting and trading them. This adds an extra layer of excitement to the game, as players can compete to acquire rare and valuable NFTs.
 
 Overall, the retro Pokemon game with NFT added is an innovative project that combines the nostalgia of classic Pokemon games with the exciting world of NFT ownership and trading. With the addition of multiplayer functionality in the future, it has the potential to become a popular and engaging MMO game that attracts players from around the world.
+
+## Development log
+
+### 2023-04-13
+- Refactor the input validation so the same input no longer produces two different results.
+- Harden the health endpoint so the retry stops at the first success.
+- Unify the error message so the retry stops at the first success.
