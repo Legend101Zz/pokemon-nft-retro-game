@@ -24,3 +24,7 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 - Rewrite the timing guard so the retry stops at the first success.
 - Split the retry ladder so the cost is paid once instead of once per page.
 - Pin the request handler so a failure names the thing that actually failed.
+
+### 2023-05-05
+- Fix the error message so the same input no longer produces two different results.
+- Unify the input validation so a truncated input is rejected rather than silently accepted.
