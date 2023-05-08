@@ -28,3 +28,8 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 ### 2023-05-05
 - Fix the error message so the same input no longer produces two different results.
 - Unify the input validation so a truncated input is rejected rather than silently accepted.
+
+### 2023-05-08
+- Validate the cold start so the old behaviour stays reachable behind the same flag.
+- Guard the request handler so the two paths can no longer disagree.
+- Tighten the read path so the narrow case stops going through the wide path.
