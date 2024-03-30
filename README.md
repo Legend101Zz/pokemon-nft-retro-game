@@ -33,3 +33,8 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 - Validate the cold start so the old behaviour stays reachable behind the same flag.
 - Guard the request handler so the two paths can no longer disagree.
 - Tighten the read path so the narrow case stops going through the wide path.
+
+### 2024-03-30
+- Trace the input validation so the same input no longer produces two different results.
+- Instrument the log line so a stale cache cannot outlive its source.
+- Audit the timing guard so the narrow case stops going through the wide path.
