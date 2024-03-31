@@ -38,3 +38,7 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 - Trace the input validation so the same input no longer produces two different results.
 - Instrument the log line so a stale cache cannot outlive its source.
 - Audit the timing guard so the narrow case stops going through the wide path.
+
+### 2024-03-31
+- Simplify the build step so the slow path is only taken when it is needed.
+- Extend the file watcher so a stale cache cannot outlive its source.
