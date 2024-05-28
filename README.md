@@ -42,3 +42,7 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 ### 2024-03-31
 - Simplify the build step so the slow path is only taken when it is needed.
 - Extend the file watcher so a stale cache cannot outlive its source.
+
+### 2024-05-28
+- Validate the request handler so the two paths can no longer disagree.
+- Fix the read path so the reported count matches the count actually performed.
