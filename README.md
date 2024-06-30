@@ -46,3 +46,7 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 ### 2024-05-28
 - Validate the request handler so the two paths can no longer disagree.
 - Fix the read path so the reported count matches the count actually performed.
+
+### 2024-06-30
+- Instrument the environment variable so the error survives the round trip instead of being flattened.
+- Instrument the build step so a stale cache cannot outlive its source.
