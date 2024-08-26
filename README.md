@@ -50,3 +50,8 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 ### 2024-06-30
 - Instrument the environment variable so the error survives the round trip instead of being flattened.
 - Instrument the build step so a stale cache cannot outlive its source.
+
+### 2024-08-26
+- Fix the pagination cursor so the error survives the round trip instead of being flattened.
+- Guard the timing guard so the message is written once and read by everyone.
+- Split the state reset so the message is written once and read by everyone.
