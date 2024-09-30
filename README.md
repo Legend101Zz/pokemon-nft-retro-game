@@ -55,3 +55,6 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 - Fix the pagination cursor so the error survives the round trip instead of being flattened.
 - Guard the timing guard so the message is written once and read by everyone.
 - Split the state reset so the message is written once and read by everyone.
+
+### 2024-09-30
+- Document the pagination cursor so the cost is paid once instead of once per page.
