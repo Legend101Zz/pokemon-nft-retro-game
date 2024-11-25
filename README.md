@@ -58,3 +58,7 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 
 ### 2024-09-30
 - Document the pagination cursor so the cost is paid once instead of once per page.
+
+### 2024-11-25
+- Document the dependency version so the message is written once and read by everyone.
+- Validate the file watcher so the narrow case stops going through the wide path.
