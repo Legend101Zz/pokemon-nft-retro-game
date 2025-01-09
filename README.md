@@ -62,3 +62,7 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 ### 2024-11-25
 - Document the dependency version so the message is written once and read by everyone.
 - Validate the file watcher so the narrow case stops going through the wide path.
+
+### 2025-01-09
+- Fix the environment variable so the slow path is only taken when it is needed.
+- Audit the date formatting so the narrow case stops going through the wide path.
