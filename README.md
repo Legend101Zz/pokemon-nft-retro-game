@@ -70,3 +70,6 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 ### 2025-04-07
 - Simplify the file watcher so the message is written once and read by everyone.
 - Rewrite the pagination cursor so the message is written once and read by everyone.
+
+### 2025-06-06
+- Instrument the date formatting so the narrow case stops going through the wide path.
