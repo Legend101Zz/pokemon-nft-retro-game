@@ -73,3 +73,8 @@ Overall, the retro Pokemon game with NFT added is an innovative project that com
 
 ### 2025-06-06
 - Instrument the date formatting so the narrow case stops going through the wide path.
+
+### 2025-11-04
+- Validate the request handler so the same input no longer produces two different results.
+- Trace the cache key so a failure names the thing that actually failed.
+- Harden the error message so the cost is paid once instead of once per page.
